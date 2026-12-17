@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rampe : mise en conformité accessibilité des boutiques en ligne</title>
+<meta name="description" content="Mise en conformité accessibilité (directive européenne EAA, RGAA) des boutiques en ligne, à prix fixe, commande en ligne.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--y:#ffd23f;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#121212,#f4f4f2);--soft:light-dark(#f4f3ee,#1d1d1d);--muted:light-dark(#4a4a4a,#b9b9b4);--line:light-dark(#dcdad2,#333);--blue:light-dark(#1f3fff,#8ea2ff)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0 0 .5em}
+h1{font-size:clamp(36px,5.2vw,58px);font-weight:800}
+h2{font-size:clamp(30px,3.6vw,44px);font-weight:800}
+h3{font-size:22px;font-weight:800}
+a{color:inherit}
+p{max-width:66ch}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px max(5vw,16px);background:var(--y);color:#121212;flex-wrap:wrap}
+nav b{font-family:Archivo,sans-serif;font-size:24px;font-weight:800}
+nav div{display:flex;gap:20px;flex-wrap:wrap;font-weight:600}
+.hero{background:var(--y);color:#121212;padding-top:8px}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center}
+.hero p{font-size:19px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:10px;text-decoration:none;border:2px solid #121212;cursor:pointer;font:700 17px Inter,sans-serif}
+.btn.dark{background:#121212;color:#fff}.btn.light{background:transparent;color:#121212}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.hero small{display:block;margin-top:14px;font-size:14px}
+svg{display:block;width:100%;height:auto}
+.law{background:#121212;color:#f4f4f2}
+.law .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.law strong{display:block;font-family:Archivo,sans-serif;font-size:clamp(34px,4vw,52px);color:var(--y);line-height:1}
+.law p{color:#cfcfca;margin:.6em 0 0}
+.law .src{grid-column:1/-1;font-size:14px;color:#a3a39e;margin:0}
+.law .src a{color:#d6d6d0}
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.offer{border:2px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column;background:var(--bg)}
+.offer.top{border-color:var(--ink)}
+.price{font-family:Archivo,sans-serif;font-size:40px;font-weight:800;margin:.1em 0}
+.price span{font-size:16px;font-weight:500;color:var(--muted)}
+.offer ul{padding-left:20px;margin:12px 0 20px;flex:1}.offer li{margin:6px 0}
+.offer .btn{border-color:var(--ink);color:var(--ink)}.offer.top .btn{background:var(--ink);color:var(--bg)}
+.tag{font-size:14px;font-weight:700;color:var(--blue)}
+.soft{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:24px}
+.step{border-top:4px solid var(--ink);padding-top:14px}
+.step b{display:block;font-family:Archivo,sans-serif;font-size:20px;margin-bottom:6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.no{border-left:6px solid var(--y);padding-left:20px}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{font-weight:700;cursor:pointer;min-height:32px}
+footer{background:#121212;color:#cfcfca;font-size:14px}
+footer .in{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+@media(max-width:900px){.hero .in,.two{grid-template-columns:minmax(0,1fr)}.offers,.law .in{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}nav div{display:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Navigation principale"><b>Rampe</b><div><a href="#offres">Offres</a><a href="#methode">Méthode</a><a href="#faq">Questions</a><a href="#mentions">Mentions légales</a></div></nav>
+
+<main>
+<header class="band hero">
+<div class="in">
+<div>
+<h1>Votre boutique en ligne doit être accessible. Nous la mettons en conformité, à prix fixe.</h1>
+<p>Depuis le 28 juin 2025, la loi impose aux sites de vente en ligne d’être utilisables par les personnes handicapées. Rampe teste votre site, vous dit exactement quoi corriger, et vérifie que c’est fait. Sans widget miracle, sans rendez-vous.</p>
+<div class="btns"><a class="btn dark" href="#offres">Voir les offres et commander</a><a class="btn light" href="#methode">Comment ça se passe</a></div>
+<small>Commande en ligne, livraison par e-mail, rapport lisible par votre développeur comme par votre direction.</small>
+</div>
+<svg viewBox="0 0 560 430" role="img" aria-labelledby="ill">
+<title id="ill">Fiche produit d'une boutique en ligne, avec quatre défauts d'accessibilité signalés : image sans description, texte trop pâle, bouton sans nom, champ sans étiquette.</title>
+<rect x="18" y="24" width="524" height="392" rx="16" fill="#121212" opacity=".18"/>
+<rect x="8" y="12" width="524" height="392" rx="16" fill="#fff" stroke="#121212" stroke-width="3"/>
+<path d="M8 28a16 16 0 0 1 16-16h492a16 16 0 0 1 16 16v20H8z" fill="#121212"/>
+<circle cx="32" cy="31" r="6" fill="#ff6b57"/><circle cx="52" cy="31" r="6" fill="#ffd23f"/><circle cx="72" cy="31" r="6" fill="#5cd68a"/>
+<rect x="100" y="23" width="300" height="16" rx="8" fill="#3a3a3a"/>
+<rect x="32" y="72" width="220" height="220" rx="12" fill="#eceae2"/>
+<path d="M70 250c20-60 50-90 72-90s52 30 72 90z" fill="#c9c4b4"/>
+<circle cx="190" cy="120" r="20" fill="#d9d4c4"/>
+<rect x="276" y="78" width="200" height="22" rx="4" fill="#121212"/>
+<rect x="276" y="110" width="150" height="14" rx="4" fill="#d8d8d8"/>
+<rect x="276" y="132" width="170" height="14" rx="4" fill="#d8d8d8"/>
+<rect x="276" y="168" width="230" height="44" rx="8" fill="#fff" stroke="#bdbdbd" stroke-width="2"/>
+<rect x="276" y="228" width="230" height="52" rx="10" fill="#1f3fff"/>
+<path d="M376 244h22l-4 16h-16z" fill="#fff"/>
+<rect x="32" y="312" width="476" height="12" rx="4" fill="#e6e6e6"/><rect x="32" y="334" width="400" height="12" rx="4" fill="#e6e6e6"/><rect x="32" y="356" width="440" height="12" rx="4" fill="#e6e6e6"/>
+<g font-family="Inter,sans-serif" font-size="14" font-weight="700">
+<g><rect x="40" y="82" width="182" height="30" rx="15" fill="#121212"/><text x="54" y="102" fill="#ffd23f">Image sans description</text></g>
+<g><rect x="318" y="104" width="134" height="30" rx="15" fill="#121212"/><text x="332" y="124" fill="#ffd23f">Texte trop pâle</text></g>
+<g><rect x="300" y="268" width="148" height="30" rx="15" fill="#121212"/><text x="314" y="288" fill="#ffd23f">Bouton sans nom</text></g>
+<g><rect x="324" y="186" width="178" height="30" rx="15" fill="#121212"/><text x="338" y="206" fill="#ffd23f">Champ sans étiquette</text></g>
+</g>
+</svg>
+</div>
+</header>
+
+<section class="band law" aria-labelledby="loi">
+<div class="in">
+<h2 id="loi" style="grid-column:1/-1;color:#fff">Ce n’est plus une option</h2>
+<div><strong>28 juin 2025</strong><p>Entrée en application de l’obligation d’accessibilité pour les services de commerce électronique (article L. 412-13 du Code de la consommation, directive européenne 2019/882).</p></div>
+<div><strong>7 500 €</strong><p>Amende maximale par manquement pour une société, cumulable, avec injonction sous astreinte possible. Contrôles par la DGCCRF ; vos clients peuvent signaler un site sur SignalConso.</p></div>
+<div><strong>6 mois</strong><p>Délai donné en juin 2026 par le tribunal judiciaire de Caen à un grand distributeur pour rendre son site et son application accessibles, en rappelant que c’est une obligation de résultat.</p></div>
+<p class="src">Sources : <a href="https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/professionnels-vos-produits-et-services-doivent-etre-conformes-la-directive-accessibilite">DGCCRF</a>, <a href="https://informations.handicap.fr/a-accessibilite-web-carrefour-condamne-par-la-justice-39309.php">Handicap.fr, juin 2026</a>. Sont dispensées pour les services les entreprises de moins de 10 salariés dont le chiffre d’affaires ou le bilan ne dépasse pas 2 M€.</p>
+</div>
+</section>
+
+<section class="band" id="offres" aria-labelledby="t-offres">
+<div class="in">
+<h2 id="t-offres">Trois offres, des prix affichés</h2>
+<p>Pas de devis à rallonge ni de réunion de cadrage : vous choisissez, vous commandez, nous livrons.</p>
+<div class="offers" id="offer-list"></div>
+<p style="margin-top:20px;color:var(--muted);font-size:15px">TVA non applicable, article 293 B du CGI : les prix affichés sont les prix payés. Paiement sécurisé par Stripe.</p>
+</div>
+</section>
+
+<section class="band soft" id="methode" aria-labelledby="t-meth">
+<div class="in">
+<h2 id="t-meth">Comment ça se passe</h2>
+<div class="steps" id="steps"></div>
+</div>
+</section>
+
+<section class="band" aria-labelledby="t-widget">
+<div class="in two">
+<div><h2 id="t-widget">Pourquoi pas un widget d’accessibilité ?</h2></div>
+<div class="no">
+<p>Les surcouches qui promettent la conformité en une ligne de code ne corrigent pas le code de votre site : les boutons restent sans nom, les formulaires sans étiquette. En 2025, l’autorité américaine de protection des consommateurs (FTC) a sanctionné d’un million de dollars un éditeur de ce type d’outil pour publicité trompeuse.</p>
+<p>Nous faisons l’inverse : nous trouvons les défauts dans votre code et vous donnons la correction exacte, ligne par ligne, puis nous vérifions.</p>
+</div>
+</div>
+</section>
+
+<section class="band soft" id="faq" aria-labelledby="t-faq">
+<div class="in">
+<h2 id="t-faq">Questions fréquentes</h2>
+<div id="faq-list"></div>
+</div>
+</section>
+
+</main>
+<footer class="band" id="mentions">
+<div class="in">
+<div><b style="color:#fff;font-family:Archivo,sans-serif;font-size:20px">Rampe</b><br>Mise en conformité accessibilité des boutiques en ligne.</div>
+<div><b style="color:#fff">Mentions légales</b><br>Éditeur : Carina, entrepreneur individuel (EI), Toulouse.<br>SIRET 132 875 667 00017. TVA non applicable, art. 293 B du CGI.<br>Hébergement : GitHub Pages, GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.<br>Paiements traités par Stripe.</div>
+</div>
+</footer>
+
+<script>
+{
+const PAY = { express: 'https://buy.stripe.com/4gMaEXfxb1gx2fN0S4eME0d', pack: 'https://buy.stripe.com/8x27sLgBf0ctbQn0S4eME0e', veille: 'https://buy.stripe.com/3cIcN5fxb7EVg6D9oAeME0f' };
+const offers = [
+ {id:'express', name:'Audit Express', price:'1 490 €', unit:'', tag:'Le plus demandé', top:true, items:['Vos 5 pages clés testées à la main et par outil : accueil, liste, fiche produit, panier, paiement','Plan de correction classé par priorité, prêt à transmettre à votre développeur','Déclaration d’accessibilité rédigée, à publier sur votre site','Livré en 5 jours ouvrés'], cta:'Commander l’audit'},
+ {id:'pack', name:'Pack Conformité', price:'4 900 €', unit:'', tag:'Pour viser la conformité', items:['Audit complet de 10 gabarits selon le RGAA 4.1','Tickets de correction détaillés, un par défaut','Contre-audit après vos corrections, inclus','Déclaration d’accessibilité et schéma pluriannuel','Livré en 10 jours ouvrés, contre-audit sous 60 jours'], cta:'Commander le pack'},
+ {id:'veille', name:'Veille Conformité', price:'149 €', unit:'par mois', tag:'Après l’audit', items:['Test automatique mensuel de vos pages clés','Alerte dès qu’une mise à jour du thème crée un défaut','Déclaration d’accessibilité tenue à jour','Sans engagement'], cta:'S’abonner'}
+];
+document.getElementById('offer-list').innerHTML = offers.map(o => `<article class="offer${o.top?' top':''}"><span class="tag">${o.tag}</span><h3>${o.name}</h3><div class="price">${o.price} <span>${o.unit}</span></div><ul>${o.items.map(i=>`<li>${i}</li>`).join('')}</ul><a class="btn" href="${PAY[o.id]}">${o.cta}</a></article>`).join('');
+const steps = [
+ ['Vous choisissez','Vous comparez les trois offres et prenez celle qui correspond à votre boutique.'],
+ ['Commande en ligne','Vous payez par carte, en toute sécurité. Un court questionnaire par e-mail remplace la réunion de lancement.'],
+ ['Audit et rapport','Tests outillés et manuels : clavier seul, lecteur d’écran, zoom, contrastes, parcours d’achat complet.'],
+ ['Corrections et vérification','Votre développeur applique les corrections. Nous les vérifions et mettons votre déclaration à jour.']
+];
+document.getElementById('steps').innerHTML = steps.map(s => `<div class="step"><b>${s[0]}</b>${s[1]}</div>`).join('');
+const faq = [
+ ['Mon entreprise est-elle concernée ?','Oui si vous vendez en ligne à des particuliers et que vous avez 10 salariés ou plus, ou plus de 2 M€ de chiffre d’affaires ou de bilan. En dessous de ces deux seuils, la loi vous dispense pour les services, mais un site accessible vend à plus de clients.'],
+ ['Ça marche avec Shopify, WooCommerce ou PrestaShop ?','Oui. Les corrections portent surtout sur le thème et quelques applications ; nous indiquons pour chaque défaut où il se trouve et comment le corriger sur votre plateforme.'],
+ ['Qui fait les corrections ?','Votre développeur ou votre agence, avec nos tickets détaillés.'],
+ ['Garantissez-vous la conformité ?','Nous garantissons un audit fait selon la méthode RGAA et un contre-audit honnête. La conformité dépend des corrections appliquées sur votre site ; aucun prestataire sérieux ne peut la promettre à l’avance.'],
+ ['Faut-il prévoir des réunions ?','Non. Tout se fait par écrit : questionnaire, rapport, questions par e-mail. Votre développeur peut nous écrire directement.'],
+ ['Que se passe-t-il si une page change après l’audit ?','La Veille Conformité teste vos pages chaque mois et vous prévient si une mise à jour introduit un nouveau défaut.']
+];
+document.getElementById('faq-list').innerHTML = faq.map(q => `<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
